@@ -1,0 +1,117 @@
+{
+  "calendars": [
+    {
+      "bytes": 73759,
+      "events": 140,
+      "file_present": true,
+      "filename": "tw-settlement.ics",
+      "id": "tw-settlement",
+      "last_attempt_status": "ok",
+      "last_success_taipei": "2026-12-26 19:13",
+      "last_success_utc": "2026-12-26T11:13:49Z",
+      "name": "台股結算",
+      "sha256": "0ce50d0830791a13685fd13e10334697159329b8283d4ff575b6941649285496",
+      "url": "https://adam88622.github.io/market-calendar/tw-settlement.ics",
+      "webcal_url": "webcal://adam88622.github.io/market-calendar/tw-settlement.ics"
+    },
+    {
+      "bytes": 16528,
+      "events": 32,
+      "file_present": true,
+      "filename": "us-settlement.ics",
+      "id": "us-settlement",
+      "last_attempt_status": "ok",
+      "last_success_taipei": "2026-12-26 19:13",
+      "last_success_utc": "2026-12-26T11:13:49Z",
+      "name": "美股結算",
+      "sha256": "cf41a245f1ab96f332bf5927e1cc123d5c089f20b17cc0fb027c2d010f9a26fb",
+      "url": "https://adam88622.github.io/market-calendar/us-settlement.ics",
+      "webcal_url": "webcal://adam88622.github.io/market-calendar/us-settlement.ics"
+    },
+    {
+      "bytes": 1225430,
+      "events": 1846,
+      "file_present": true,
+      "filename": "tw-earnings.ics",
+      "id": "tw-earnings",
+      "last_attempt_status": "ok",
+      "last_success_taipei": "2026-12-26 19:13",
+      "last_success_utc": "2026-12-26T11:13:49Z",
+      "name": "台股法說與財報",
+      "sha256": "85ef87ec13af977e4309e9ab9232af97eafaa2c2e48227138cf8aaafd706e0eb",
+      "url": "https://adam88622.github.io/market-calendar/tw-earnings.ics",
+      "webcal_url": "webcal://adam88622.github.io/market-calendar/tw-earnings.ics"
+    },
+    {
+      "bytes": 67713,
+      "events": 122,
+      "file_present": true,
+      "filename": "us-earnings.ics",
+      "id": "us-earnings",
+      "last_attempt_status": "ok",
+      "last_success_taipei": "2026-12-26 19:13",
+      "last_success_utc": "2026-12-26T11:13:49Z",
+      "name": "美股財報（AI 供應鏈）",
+      "sha256": "8a8f09a1822c81e5c0d30fd7b193ed52e2fd35febd2f40ee6a3a84666b485ec4",
+      "url": "https://adam88622.github.io/market-calendar/us-earnings.ics",
+      "webcal_url": "webcal://adam88622.github.io/market-calendar/us-earnings.ics"
+    },
+    {
+      "bytes": 41835,
+      "events": 62,
+      "file_present": true,
+      "filename": "global-holidays.ics",
+      "id": "global-holidays",
+      "last_attempt_status": "ok",
+      "last_success_taipei": "2026-12-26 19:13",
+      "last_success_utc": "2026-12-26T11:13:49Z",
+      "name": "海外休市（美日韓）",
+      "sha256": "ea38a1dd663ad8836319024070bb94d1e27c666a00959a27a7074a2c75efa9bd",
+      "url": "https://adam88622.github.io/market-calendar/global-holidays.ics",
+      "webcal_url": "webcal://adam88622.github.io/market-calendar/global-holidays.ics"
+    }
+  ],
+  "generated_at_taipei": "2026-12-26 19:13",
+  "generated_at_utc": "2026-12-26T11:13:50Z",
+  "run": {
+    "exit_code": 0,
+    "failures": [],
+    "outcome": "completed",
+    "report_missing": false,
+    "state_db": "restored"
+  },
+  "schema_version": 1,
+  "site_url": "https://adam88622.github.io/market-calendar/",
+  "sources": {
+    "mops": {
+      "detail": {
+        "errors": 0,
+        "expected_scopes": 4,
+        "ok_scopes": 4,
+        "records": 927
+      },
+      "error_samples": [],
+      "status": "ok"
+    },
+    "yahoo": {
+      "detail": {
+        "enabled": true,
+        "errors": 0,
+        "records": 48
+      },
+      "error_samples": [],
+      "status": "ok"
+    },
+    "yfinance": {
+      "detail": {
+        "failed": 0,
+        "ok": 57,
+        "queued": 0,
+        "timeout": 0,
+        "total": 57
+      },
+      "error_samples": [],
+      "status": "ok"
+    }
+  }
+}
